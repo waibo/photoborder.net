@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>如何在 iPhone 和 Mac 上给相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框 | 白边相框</title>
+  <meta name="description" content="无需先导进电脑转 JPG！直接在 iPhone、iPad 和 Mac 上打开相机 RAW 原片，16 位显影对齐机内亮度、保留 Display P3 广色域与完整 EXIF，一键出白边成图。">
+  <meta name="google-site-verification" content="Rt8OCb2EooQslVCG9Jaet_7uPYm05JE1Eoe8-5gX-HA">
+  <link rel="canonical" href="https://photoborder.net/zh-hans/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="en" href="https://photoborder.net/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/camera-raw-white-border/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PhotoBorder">
+  <meta property="og:title" content="如何在 iPhone 和 Mac 上给相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框 | 白边相框">
+  <meta property="og:description" content="无需先导进电脑转 JPG！直接在 iPhone、iPad 和 Mac 上打开相机 RAW 原片，16 位显影对齐机内亮度、保留 Display P3 广色域与完整 EXIF，一键出白边成图。">
+  <meta property="og:url" content="https://photoborder.net/zh-hans/guides/camera-raw-white-border/">
+  <meta property="og:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="如何在 iPhone 和 Mac 上给相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框 | 白边相框">
+  <meta name="twitter:description" content="无需先导进电脑转 JPG！直接在 iPhone、iPad 和 Mac 上打开相机 RAW 原片，16 位显影对齐机内亮度、保留 Display P3 广色域与完整 EXIF，一键出白边成图。">
+  <meta name="twitter:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框工作流","description":"无需先导进电脑转 JPG！直接在 iPhone、iPad 和 Mac 上打开相机 RAW 原片，16 位显影对齐机内亮度、保留 Display P3 广色域与完整 EXIF，一键出白边成图。","inLanguage":"zh-Hans","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://photoborder.net/assets/gallery/dark-centered.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://photoborder.net/zh-hans/guides/camera-raw-white-border/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"PhotoBorder","url":"https://photoborder.net/","logo":{"@type":"ImageObject","url":"https://photoborder.net/assets/app-icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"白边相框","item":"https://photoborder.net/zh-hans/"},{"@type":"ListItem","position":2,"name":"教程指南","item":"https://photoborder.net/zh-hans/guides/"},{"@type":"ListItem","position":3,"name":"相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框工作流","item":"https://photoborder.net/zh-hans/guides/camera-raw-white-border/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"用 RAW 的「机内原片」导出需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。「机内原片」可直接计入每日 3 次免费导出额度；保留其他 RAW 专属风格或在 RAW 上叠加自定义 LUT 需要 Pro。"}},{"@type":"Question","name":"Mac 版也支持直接拖入 RAW 文件吗？","acceptedAnswer":{"@type":"Answer","text":"支持。原生 macOS 14+ 版本可直接从访达拖放或右键「打开方式」进入白边相框。"}}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/zh-hans/"><img src="/assets/app-icon.png" alt="PhotoBorder" width="28" height="28"><span>白边相框</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/zh-hans/tools/exif-white-border/">在线 EXIF 白边</a>
+          <a href="/zh-hans/guides/" class="active">教程指南</a>
+          <a href="/zh-hans/support/">帮助与支持</a>
+        </nav>
+        <select id="pb-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/guides/camera-raw-white-border/">English</option><option value="/zh-hans/guides/camera-raw-white-border/" selected>简体中文</option><option value="/zh-hant/guides/camera-raw-white-border/">繁體中文</option><option value="/th/guides/camera-raw-white-border/">ไทย</option><option value="/ja/guides/camera-raw-white-border/">日本語</option><option value="/ko/guides/camera-raw-white-border/">한국어</option><option value="/vi/">Tiếng Việt</option><option value="/id/">Bahasa Indonesia</option><option value="/tr/">Türkçe</option><option value="/fr/">Français</option><option value="/de/">Deutsch</option><option value="/es/">Español (España)</option><option value="/es-mx/">Español (México)</option><option value="/pt-br/">Português (Brasil)</option><option value="/it/">Italiano</option><option value="/ru/">Русский</option><option value="/ar/">العربية</option><option value="/nl/">Nederlands</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/zh-hans/">白边相框</a> › <a href="/zh-hans/guides/">教程指南</a> › <span>相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框工作流</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框工作流</h1>
+        <p class="meta">2026-12-06 · 白边相框</p>
+        <figure class="guide-hero">
+          <img src="/assets/gallery/dark-centered.webp" alt="相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框工作流" width="450" height="676">
+        </figure>
+      <p>绝大多数白边工具只认压缩后的 JPG，相机党往往要先把 RAW 导进电脑转一遍图，再传回手机加边框。<strong>白边相框 PhotoBorder</strong> 从 1.0.16 起原生支持相机 RAW 直读与 16 位显影，让外拍出图一步到位。</p>
+      <h2>1. 支持的 RAW 格式与处理管线</h2>
+      <ul>
+        <li><strong>覆盖主流相机格式：</strong>支持 <strong>RAF、CR3、ARW、NEF、DNG</strong>，在「照片」、文件 App、Mac 访达拖放与分享菜单中均可直接打开。</li>
+        <li><strong>秒出预览 + 16 位显影：</strong>先秒开内嵌预览方便你即时调边框排版，后台同步完成 16 位显影并自动匹配机内亮度，不会发灰发暗。</li>
+        <li><strong>广色域与完整 EXIF：</strong>导出保留 Display P3 与完整 EXIF 参数，100% 本地运算不上传。</li>
+      </ul>
+      <h2>2. 手头是 JPG 照片？</h2>
+      <p>如果是已经导出的 JPG 照片，可以直接用我们的 <a href="/zh-hans/tools/exif-white-border/">免费在线 EXIF 白边框生成器</a> 在浏览器里 3 秒出图。</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id6801197127?pt=1155883&ct=web_zhcn_g_raw&mt=8" target="_blank" rel="noopener">在 App Store 下载</a>
+          <a class="button secondary" href="/zh-hans/tools/exif-white-border/">免费在线试用工具 →</a>
+        </div>
+
+        <h2>常见问题</h2>
+        <h3>用 RAW 的「机内原片」导出需要付费吗？</h3>
+        <p>不需要。「机内原片」可直接计入每日 3 次免费导出额度；保留其他 RAW 专属风格或在 RAW 上叠加自定义 LUT 需要 Pro。</p>
+        <h3>Mac 版也支持直接拖入 RAW 文件吗？</h3>
+        <p>支持。原生 macOS 14+ 版本可直接从访达拖放或右键「打开方式」进入白边相框。</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">相关指南</h2>
+        <ul>
+        <li><a href="/zh-hans/guides/why-photo-lost-exif/">为什么照片读不到 EXIF 参数？传图不丢拍摄信息完全指南</a></li>
+        <li><a href="/zh-hans/guides/instagram-white-border-ratios/">Instagram 与小红书照片白边框最佳画布比例指南（4:5 / 3:4 / 1:1）</a></li>
+        <li><a href="/zh-hans/guides/polaroid-handwriting-fonts/">拍立得相纸质感 + 手写字体：让旅行照片自带胶片温度</a></li>
+        <li><a href="/zh-hans/guides/custom-cube-xmp-lut-iphone/">在 iPhone 与 Mac 上导入自定义 .cube / .xmp 胶片 LUT 并加白边</a></li>
+        <li><a href="/zh-hans/guides/film-photo-manual-exif-batch/">胶片扫描照片手填参数 &amp; 整卷批量导出 50 张白边实战</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 PhotoBorder · <a href="https://nicerhythm.net/">NiceRhythm</a></span><span><a href="/zh-hans/privacy/">隐私政策</a> · <a href="/zh-hans/terms/">Pro 服务条款</a></span></footer>
+  </div>
+</body>
+</html>

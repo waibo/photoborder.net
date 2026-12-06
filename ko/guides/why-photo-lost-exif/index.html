@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>사진 EXIF 정보가 사라지는 이유와 해결법 (카카오톡·에어드롭·스크린샷) | PhotoBorder</title>
+  <meta name="description" content="사진 흰 테두리에 카메라·렌즈·조리개·ISO가 표시되지 않을 때의 원인을 정리했습니다. 카카오톡 원본 전송, AirDrop, SD 리더기 활용법과 수동 입력 방법.">
+  <meta name="google-site-verification" content="Rt8OCb2EooQslVCG9Jaet_7uPYm05JE1Eoe8-5gX-HA">
+  <link rel="canonical" href="https://photoborder.net/ko/guides/why-photo-lost-exif/">
+  <link rel="alternate" hreflang="en" href="https://photoborder.net/guides/why-photo-lost-exif/">
+  <link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/why-photo-lost-exif/">
+  <link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/why-photo-lost-exif/">
+  <link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/why-photo-lost-exif/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/why-photo-lost-exif/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/why-photo-lost-exif/">
+  <link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/why-photo-lost-exif/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PhotoBorder">
+  <meta property="og:title" content="사진 EXIF 정보가 사라지는 이유와 해결법 (카카오톡·에어드롭·스크린샷) | PhotoBorder">
+  <meta property="og:description" content="사진 흰 테두리에 카메라·렌즈·조리개·ISO가 표시되지 않을 때의 원인을 정리했습니다. 카카오톡 원본 전송, AirDrop, SD 리더기 활용법과 수동 입력 방법.">
+  <meta property="og:url" content="https://photoborder.net/ko/guides/why-photo-lost-exif/">
+  <meta property="og:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="사진 EXIF 정보가 사라지는 이유와 해결법 (카카오톡·에어드롭·스크린샷) | PhotoBorder">
+  <meta name="twitter:description" content="사진 흰 테두리에 카메라·렌즈·조리개·ISO가 표시되지 않을 때의 원인을 정리했습니다. 카카오톡 원본 전송, AirDrop, SD 리더기 활용법과 수동 입력 방법.">
+  <meta name="twitter:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"사진 EXIF 촬영 정보가 사라지는 이유와 원본 유지 방법","description":"사진 흰 테두리에 카메라·렌즈·조리개·ISO가 표시되지 않을 때의 원인을 정리했습니다. 카카오톡 원본 전송, AirDrop, SD 리더기 활용법과 수동 입력 방법.","inLanguage":"ko","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://photoborder.net/assets/gallery/classic-white.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://photoborder.net/ko/guides/why-photo-lost-exif/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"PhotoBorder","url":"https://photoborder.net/","logo":{"@type":"ImageObject","url":"https://photoborder.net/assets/app-icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"포토보더","item":"https://photoborder.net/ko/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://photoborder.net/ko/guides/"},{"@type":"ListItem","position":3,"name":"사진 EXIF 촬영 정보가 사라지는 이유와 원본 유지 방법","item":"https://photoborder.net/ko/guides/why-photo-lost-exif/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"카카오톡 원본 전송 시 EXIF가 유지되나요?","acceptedAnswer":{"@type":"Answer","text":"네, 원본 화질 전송 시 기본 촬영 정보가 유지되지만 가장 확실한 방법은 AirDrop이나 파일 전송입니다."}},{"@type":"Question","name":"PhotoBorder 앱으로 저장하면 원본 EXIF가 남나요?","acceptedAnswer":{"@type":"Answer","text":"네, 원본 EXIF가 유지되며 GPS 위치 정보는 위치 옵션을 켠 경우에만 포함됩니다."}}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/ko/"><img src="/assets/app-icon.png" alt="PhotoBorder" width="28" height="28"><span>포토보더</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/ko/tools/exif-white-border/">EXIF 흰 테두리</a>
+          <a href="/ko/guides/" class="active">가이드</a>
+          <a href="/ko/support/">도움말 및 지원</a>
+        </nav>
+        <select id="pb-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/guides/why-photo-lost-exif/">English</option><option value="/zh-hans/guides/why-photo-lost-exif/">简体中文</option><option value="/zh-hant/guides/why-photo-lost-exif/">繁體中文</option><option value="/th/guides/why-photo-lost-exif/">ไทย</option><option value="/ja/guides/why-photo-lost-exif/">日本語</option><option value="/ko/guides/why-photo-lost-exif/" selected>한국어</option><option value="/vi/">Tiếng Việt</option><option value="/id/">Bahasa Indonesia</option><option value="/tr/">Türkçe</option><option value="/fr/">Français</option><option value="/de/">Deutsch</option><option value="/es/">Español (España)</option><option value="/es-mx/">Español (México)</option><option value="/pt-br/">Português (Brasil)</option><option value="/it/">Italiano</option><option value="/ru/">Русский</option><option value="/ar/">العربية</option><option value="/nl/">Nederlands</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/ko/">포토보더</a> › <a href="/ko/guides/">가이드</a> › <span>사진 EXIF 촬영 정보가 사라지는 이유와 원본 유지 방법</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>사진 EXIF 촬영 정보가 사라지는 이유와 원본 유지 방법</h1>
+        <p class="meta">2026-12-06 · 포토보더</p>
+        <figure class="guide-hero">
+          <img src="/assets/gallery/classic-white.webp" alt="사진 EXIF 촬영 정보가 사라지는 이유와 원본 유지 방법" width="450" height="676">
+        </figure>
+      <p>사진에 흰 테두리와 EXIF 정보를 넣으려는데 카메라 모델이나 조리개, 셔터 속도, ISO가 보이지 않는다면 공유 또는 편집 과정에서 EXIF 메타데이터가 삭제되었기 때문입니다.</p>
+      <h2>1. EXIF가 사라지는 대표적인 4가지 경우</h2>
+      <ul>
+        <li><strong>카카오톡·메신저 일반 화질 전송:</strong> 용량 절감과 개인정보 보호를 위해 EXIF와 위치 정보가 제거됩니다.</li>
+        <li><strong>스크린샷 캡처:</strong> 화면 캡처로 만든 이미지는 카메라 메타데이터가 전혀 없습니다.</li>
+        <li><strong>SNS 재저장 이미지:</strong> 인스타그램·스레드 등에서 다시 저장한 사진은 EXIF가 지워집니다.</li>
+        <li><strong>필름 현상소 스캔 파일:</strong> 아날로그 필름 스캔본은 카메라·렌즈 EXIF가 비어 있습니다.</li>
+      </ul>
+      <h2>2. EXIF를 유지하며 사진 옮기는 방법</h2>
+      <ul>
+        <li><strong>카카오톡:</strong> 화질 설정에서 반드시 <strong>원본</strong>으로 전송하세요.</li>
+        <li><strong>카메라 → 아이폰/맥:</strong> SD 카드 리더기로 직접 가져오거나 카메라 공식 앱에서 원본 크기 전송을 선택하세요.</li>
+        <li><strong>아이폰 ↔ 맥:</strong> AirDrop 또는 PhotoBorder의 로컬 Handoff 기능으로 EXIF와 Display P3 색상을 그대로 전송할 수 있습니다.</li>
+      </ul>
+      <h2>3. 이미 EXIF가 없는 사진이라면?</h2>
+      <p><a href="/ko/tools/exif-white-border/">무료 온라인 EXIF 흰 테두리 도구</a>에서 사진을 올려 EXIF 유무를 즉시 확인하고, 비어 있는 카메라/렌즈/설정을 직접 입력해 저장할 수 있습니다.</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id6801197127?pt=1155883&ct=web_ko_g_exif&mt=8" target="_blank" rel="noopener">App Store에서 다운로드</a>
+          <a class="button secondary" href="/ko/tools/exif-white-border/">무료 온라인 도구 써보기 →</a>
+        </div>
+
+        <h2>자주 묻는 질문</h2>
+        <h3>카카오톡 원본 전송 시 EXIF가 유지되나요?</h3>
+        <p>네, 원본 화질 전송 시 기본 촬영 정보가 유지되지만 가장 확실한 방법은 AirDrop이나 파일 전송입니다.</p>
+        <h3>PhotoBorder 앱으로 저장하면 원본 EXIF가 남나요?</h3>
+        <p>네, 원본 EXIF가 유지되며 GPS 위치 정보는 위치 옵션을 켠 경우에만 포함됩니다.</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">관련 가이드</h2>
+        <ul>
+        <li><a href="/ko/guides/camera-raw-white-border/">카메라 RAW(RAF / CR3 / ARW / NEF / DNG) 바로 열어 EXIF 흰 테두리 만들기</a></li>
+        <li><a href="/ko/guides/instagram-white-border-ratios/">인스타그램 안 잘리게 흰 테두리 넣는 최적 비율 가이드 (4:5 / 3:4 / 1:1)</a></li>
+        <li><a href="/ko/guides/polaroid-handwriting-fonts/">한글 손글씨 폰트로 감성 폴라로이드 사진 프레임 만들기</a></li>
+        <li><a href="/ko/guides/custom-cube-xmp-lut-iphone/">아이폰·맥에서 .cube 및 Lightroom .xmp LUT 불러오기 가이드</a></li>
+        <li><a href="/ko/guides/film-photo-manual-exif-batch/">필름 스캔 사진 수동 EXIF 입력 &amp; 최대 50장 일괄 흰 테두리 저장</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 PhotoBorder · <a href="https://nicerhythm.net/">NiceRhythm</a></span><span><a href="/ko/privacy/">개인정보 처리방침</a> · <a href="/ko/terms/">Pro 이용약관</a></span></footer>
+  </div>
+</body>
+</html>

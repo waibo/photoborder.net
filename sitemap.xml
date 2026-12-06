@@ -3025,4 +3025,508 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://photoborder.net/nl/tools/instagram-white-border/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/tools/instagram-white-border/"/>
   </url>
+  <url>
+    <loc>https://photoborder.net/guides/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/th/guides/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ja/guides/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ko/guides/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hans/guides/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hant/guides/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/guides/why-photo-lost-exif/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/th/guides/why-photo-lost-exif/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ja/guides/why-photo-lost-exif/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ko/guides/why-photo-lost-exif/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hans/guides/why-photo-lost-exif/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hant/guides/why-photo-lost-exif/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/why-photo-lost-exif/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/why-photo-lost-exif/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/guides/camera-raw-white-border/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/th/guides/camera-raw-white-border/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ja/guides/camera-raw-white-border/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ko/guides/camera-raw-white-border/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hans/guides/camera-raw-white-border/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hant/guides/camera-raw-white-border/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/camera-raw-white-border/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/camera-raw-white-border/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/guides/instagram-white-border-ratios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/th/guides/instagram-white-border-ratios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ja/guides/instagram-white-border-ratios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ko/guides/instagram-white-border-ratios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hans/guides/instagram-white-border-ratios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hant/guides/instagram-white-border-ratios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/instagram-white-border-ratios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/instagram-white-border-ratios/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/guides/polaroid-handwriting-fonts/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/th/guides/polaroid-handwriting-fonts/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ja/guides/polaroid-handwriting-fonts/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ko/guides/polaroid-handwriting-fonts/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hant/guides/polaroid-handwriting-fonts/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/polaroid-handwriting-fonts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/polaroid-handwriting-fonts/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/guides/custom-cube-xmp-lut-iphone/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/th/guides/custom-cube-xmp-lut-iphone/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ja/guides/custom-cube-xmp-lut-iphone/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ko/guides/custom-cube-xmp-lut-iphone/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hans/guides/custom-cube-xmp-lut-iphone/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hant/guides/custom-cube-xmp-lut-iphone/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/custom-cube-xmp-lut-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/custom-cube-xmp-lut-iphone/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/guides/film-photo-manual-exif-batch/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/th/guides/film-photo-manual-exif-batch/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ja/guides/film-photo-manual-exif-batch/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/ko/guides/film-photo-manual-exif-batch/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hans/guides/film-photo-manual-exif-batch/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+  </url>
+  <url>
+    <loc>https://photoborder.net/zh-hant/guides/film-photo-manual-exif-batch/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/film-photo-manual-exif-batch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/film-photo-manual-exif-batch/"/>
+  </url>
 </urlset>

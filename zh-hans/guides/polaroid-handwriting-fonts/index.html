@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>如何用拍立得相纸与手写字体（含自定义 TTF/OTF）制作胶片感照片 | 白边相框</title>
+  <meta name="description" content="详解拍立得米白相纸颗粒、手工感弯曲毛边，以及如何在 iPhone / Mac 导入自己的中文字体 .ttf / .otf 与内置泰文/韩文手写体排版。">
+  <meta name="google-site-verification" content="Rt8OCb2EooQslVCG9Jaet_7uPYm05JE1Eoe8-5gX-HA">
+  <link rel="canonical" href="https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/">
+  <link rel="alternate" hreflang="en" href="https://photoborder.net/guides/polaroid-handwriting-fonts/">
+  <link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/polaroid-handwriting-fonts/">
+  <link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/polaroid-handwriting-fonts/">
+  <link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/polaroid-handwriting-fonts/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/polaroid-handwriting-fonts/">
+  <link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/polaroid-handwriting-fonts/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PhotoBorder">
+  <meta property="og:title" content="如何用拍立得相纸与手写字体（含自定义 TTF/OTF）制作胶片感照片 | 白边相框">
+  <meta property="og:description" content="详解拍立得米白相纸颗粒、手工感弯曲毛边，以及如何在 iPhone / Mac 导入自己的中文字体 .ttf / .otf 与内置泰文/韩文手写体排版。">
+  <meta property="og:url" content="https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/">
+  <meta property="og:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="如何用拍立得相纸与手写字体（含自定义 TTF/OTF）制作胶片感照片 | 白边相框">
+  <meta name="twitter:description" content="详解拍立得米白相纸颗粒、手工感弯曲毛边，以及如何在 iPhone / Mac 导入自己的中文字体 .ttf / .otf 与内置泰文/韩文手写体排版。">
+  <meta name="twitter:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"拍立得相纸质感 + 手写字体：让旅行照片自带胶片温度","description":"详解拍立得米白相纸颗粒、手工感弯曲毛边，以及如何在 iPhone / Mac 导入自己的中文字体 .ttf / .otf 与内置泰文/韩文手写体排版。","inLanguage":"zh-Hans","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://photoborder.net/assets/gallery/instant-polaroid.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"PhotoBorder","url":"https://photoborder.net/","logo":{"@type":"ImageObject","url":"https://photoborder.net/assets/app-icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"白边相框","item":"https://photoborder.net/zh-hans/"},{"@type":"ListItem","position":2,"name":"教程指南","item":"https://photoborder.net/zh-hans/guides/"},{"@type":"ListItem","position":3,"name":"拍立得相纸质感 + 手写字体：让旅行照片自带胶片温度","item":"https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"导入的自定义中文字体会被安装到系统里吗？","acceptedAnswer":{"@type":"Answer","text":"不会，字体仅保存在 PhotoBorder App 沙盒内并通过你的个人 iCloud 同步，安全干净。"}}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/zh-hans/"><img src="/assets/app-icon.png" alt="PhotoBorder" width="28" height="28"><span>白边相框</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/zh-hans/tools/exif-white-border/">在线 EXIF 白边</a>
+          <a href="/zh-hans/guides/" class="active">教程指南</a>
+          <a href="/zh-hans/support/">帮助与支持</a>
+        </nav>
+        <select id="pb-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/guides/polaroid-handwriting-fonts/">English</option><option value="/zh-hans/guides/polaroid-handwriting-fonts/" selected>简体中文</option><option value="/zh-hant/guides/polaroid-handwriting-fonts/">繁體中文</option><option value="/th/guides/polaroid-handwriting-fonts/">ไทย</option><option value="/ja/guides/polaroid-handwriting-fonts/">日本語</option><option value="/ko/guides/polaroid-handwriting-fonts/">한국어</option><option value="/vi/">Tiếng Việt</option><option value="/id/">Bahasa Indonesia</option><option value="/tr/">Türkçe</option><option value="/fr/">Français</option><option value="/de/">Deutsch</option><option value="/es/">Español (España)</option><option value="/es-mx/">Español (México)</option><option value="/pt-br/">Português (Brasil)</option><option value="/it/">Italiano</option><option value="/ru/">Русский</option><option value="/ar/">العربية</option><option value="/nl/">Nederlands</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/zh-hans/">白边相框</a> › <a href="/zh-hans/guides/">教程指南</a> › <span>拍立得相纸质感 + 手写字体：让旅行照片自带胶片温度</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>拍立得相纸质感 + 手写字体：让旅行照片自带胶片温度</h1>
+        <p class="meta">2026-12-06 · 白边相框</p>
+        <figure class="guide-hero">
+          <img src="/assets/gallery/instant-polaroid.webp" alt="拍立得相纸质感 + 手写字体：让旅行照片自带胶片温度" width="450" height="676">
+        </figure>
+      <p>一张有呼吸感的拍立得成图，核心在三个细节：<strong>微暖相纸底色与纸纹颗粒</strong>、<strong>照片边缘轻微压痕</strong>，以及底部留白处恰到好处的<strong>手写体旅行笔记与 EXIF 参数</strong>。</p>
+      <h2>1. 内置多语言字体 + 自由导入中文字体</h2>
+      <ul>
+        <li>内置 25+ 精选免费商用字体（含拉丁手写体、韩文手写体 Gaegu / Nanum Pen、泰文手写体 Mali / Prompt / Trirong）。</li>
+        <li>支持直接从「文件」或访达导入任意自己的 <strong>.ttf / .otf 中文字体</strong>（最高 30MB），通过 iCloud 在 iPhone、iPad、Mac 之间自动同步。</li>
+      </ul>
+      <h2>2. 先在浏览器里免费试试</h2>
+      <p>点击进入 <a href="/zh-hans/tools/polaroid-frame/">免费在线拍立得相框生成器</a>，无需下载即可预览拍立得留白与文字排版效果。</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id6801197127?pt=1155883&ct=web_zhcn_g_polar&mt=8" target="_blank" rel="noopener">在 App Store 下载</a>
+          <a class="button secondary" href="/zh-hans/tools/polaroid-frame/">免费在线试用工具 →</a>
+        </div>
+
+        <h2>常见问题</h2>
+        <h3>导入的自定义中文字体会被安装到系统里吗？</h3>
+        <p>不会，字体仅保存在 PhotoBorder App 沙盒内并通过你的个人 iCloud 同步，安全干净。</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">相关指南</h2>
+        <ul>
+        <li><a href="/zh-hans/guides/why-photo-lost-exif/">为什么照片读不到 EXIF 参数？传图不丢拍摄信息完全指南</a></li>
+        <li><a href="/zh-hans/guides/camera-raw-white-border/">相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框工作流</a></li>
+        <li><a href="/zh-hans/guides/instagram-white-border-ratios/">Instagram 与小红书照片白边框最佳画布比例指南（4:5 / 3:4 / 1:1）</a></li>
+        <li><a href="/zh-hans/guides/custom-cube-xmp-lut-iphone/">在 iPhone 与 Mac 上导入自定义 .cube / .xmp 胶片 LUT 并加白边</a></li>
+        <li><a href="/zh-hans/guides/film-photo-manual-exif-batch/">胶片扫描照片手填参数 &amp; 整卷批量导出 50 张白边实战</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 PhotoBorder · <a href="https://nicerhythm.net/">NiceRhythm</a></span><span><a href="/zh-hans/privacy/">隐私政策</a> · <a href="/zh-hans/terms/">Pro 服务条款</a></span></footer>
+  </div>
+</body>
+</html>

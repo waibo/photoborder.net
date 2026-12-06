@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>카메라 RAW 사진(RAF·CR3·ARW·NEF·DNG)에 EXIF 흰 테두리 넣기 | PhotoBorder</title>
+  <meta name="description" content="JPEG로 먼저 변환할 필요 없이 아이폰·아이패드·맥에서 카메라 RAW를 16비트 현상하고 EXIF와 Display P3 색상을 유지한 채 흰 테두리를 입히는 방법.">
+  <meta name="google-site-verification" content="Rt8OCb2EooQslVCG9Jaet_7uPYm05JE1Eoe8-5gX-HA">
+  <link rel="canonical" href="https://photoborder.net/ko/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="en" href="https://photoborder.net/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/camera-raw-white-border/">
+  <link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/camera-raw-white-border/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PhotoBorder">
+  <meta property="og:title" content="카메라 RAW 사진(RAF·CR3·ARW·NEF·DNG)에 EXIF 흰 테두리 넣기 | PhotoBorder">
+  <meta property="og:description" content="JPEG로 먼저 변환할 필요 없이 아이폰·아이패드·맥에서 카메라 RAW를 16비트 현상하고 EXIF와 Display P3 색상을 유지한 채 흰 테두리를 입히는 방법.">
+  <meta property="og:url" content="https://photoborder.net/ko/guides/camera-raw-white-border/">
+  <meta property="og:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="카메라 RAW 사진(RAF·CR3·ARW·NEF·DNG)에 EXIF 흰 테두리 넣기 | PhotoBorder">
+  <meta name="twitter:description" content="JPEG로 먼저 변환할 필요 없이 아이폰·아이패드·맥에서 카메라 RAW를 16비트 현상하고 EXIF와 Display P3 색상을 유지한 채 흰 테두리를 입히는 방법.">
+  <meta name="twitter:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"카메라 RAW(RAF / CR3 / ARW / NEF / DNG) 바로 열어 EXIF 흰 테두리 만들기","description":"JPEG로 먼저 변환할 필요 없이 아이폰·아이패드·맥에서 카메라 RAW를 16비트 현상하고 EXIF와 Display P3 색상을 유지한 채 흰 테두리를 입히는 방법.","inLanguage":"ko","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://photoborder.net/assets/gallery/dark-centered.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://photoborder.net/ko/guides/camera-raw-white-border/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"PhotoBorder","url":"https://photoborder.net/","logo":{"@type":"ImageObject","url":"https://photoborder.net/assets/app-icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"포토보더","item":"https://photoborder.net/ko/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://photoborder.net/ko/guides/"},{"@type":"ListItem","position":3,"name":"카메라 RAW(RAF / CR3 / ARW / NEF / DNG) 바로 열어 EXIF 흰 테두리 만들기","item":"https://photoborder.net/ko/guides/camera-raw-white-border/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"RAW 파일의 카메라 원본 내보내기는 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네, 하루 3회 무료 내보내기 한도 내에서 바로 사용할 수 있습니다."}}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/ko/"><img src="/assets/app-icon.png" alt="PhotoBorder" width="28" height="28"><span>포토보더</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/ko/tools/exif-white-border/">EXIF 흰 테두리</a>
+          <a href="/ko/guides/" class="active">가이드</a>
+          <a href="/ko/support/">도움말 및 지원</a>
+        </nav>
+        <select id="pb-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/guides/camera-raw-white-border/">English</option><option value="/zh-hans/guides/camera-raw-white-border/">简体中文</option><option value="/zh-hant/guides/camera-raw-white-border/">繁體中文</option><option value="/th/guides/camera-raw-white-border/">ไทย</option><option value="/ja/guides/camera-raw-white-border/">日本語</option><option value="/ko/guides/camera-raw-white-border/" selected>한국어</option><option value="/vi/">Tiếng Việt</option><option value="/id/">Bahasa Indonesia</option><option value="/tr/">Türkçe</option><option value="/fr/">Français</option><option value="/de/">Deutsch</option><option value="/es/">Español (España)</option><option value="/es-mx/">Español (México)</option><option value="/pt-br/">Português (Brasil)</option><option value="/it/">Italiano</option><option value="/ru/">Русский</option><option value="/ar/">العربية</option><option value="/nl/">Nederlands</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/ko/">포토보더</a> › <a href="/ko/guides/">가이드</a> › <span>카메라 RAW(RAF / CR3 / ARW / NEF / DNG) 바로 열어 EXIF 흰 테두리 만들기</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>카메라 RAW(RAF / CR3 / ARW / NEF / DNG) 바로 열어 EXIF 흰 테두리 만들기</h1>
+        <p class="meta">2026-12-06 · 포토보더</p>
+        <figure class="guide-hero">
+          <img src="/assets/gallery/dark-centered.webp" alt="카메라 RAW(RAF / CR3 / ARW / NEF / DNG) 바로 열어 EXIF 흰 테두리 만들기" width="450" height="676">
+        </figure>
+      <p>대부분의 프레임 앱은 JPEG만 지원하지만, <strong>PhotoBorder</strong>는 카메라 RAW 파일(RAF, CR3, ARW, NEF, DNG)을 바로 열어 16비트 현상과 EXIF 흰 테두리 저장을 한 번에 끝낼 수 있습니다.</p>
+      <h2>1. 지원 포맷 및 장점</h2>
+      <ul>
+        <li><strong>RAF / CR3 / ARW / NEF / DNG</strong> 직접 열기 (사진 앱, 파일 앱, Mac Finder 드래그 지원)</li>
+        <li>임베디드 프리뷰를 즉시 보여주고 백그라운드에서 16비트 현상 및 밝기 매칭 처리</li>
+        <li>EXIF 메타데이터와 Display P3 광색역을 100% 기기 내에서 유지</li>
+      </ul>
+      <h2>2. JPEG 사진 빠른 웹 체험</h2>
+      <p>이미 JPEG 파일이 있다면 <a href="/ko/tools/exif-white-border/">무료 온라인 EXIF 흰 테두리 생성기</a>에서 설치 없이 바로 테스트해 보세요.</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id6801197127?pt=1155883&ct=web_ko_g_raw&mt=8" target="_blank" rel="noopener">App Store에서 다운로드</a>
+          <a class="button secondary" href="/ko/tools/exif-white-border/">무료 온라인 도구 써보기 →</a>
+        </div>
+
+        <h2>자주 묻는 질문</h2>
+        <h3>RAW 파일의 카메라 원본 내보내기는 무료인가요?</h3>
+        <p>네, 하루 3회 무료 내보내기 한도 내에서 바로 사용할 수 있습니다.</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">관련 가이드</h2>
+        <ul>
+        <li><a href="/ko/guides/why-photo-lost-exif/">사진 EXIF 촬영 정보가 사라지는 이유와 원본 유지 방법</a></li>
+        <li><a href="/ko/guides/instagram-white-border-ratios/">인스타그램 안 잘리게 흰 테두리 넣는 최적 비율 가이드 (4:5 / 3:4 / 1:1)</a></li>
+        <li><a href="/ko/guides/polaroid-handwriting-fonts/">한글 손글씨 폰트로 감성 폴라로이드 사진 프레임 만들기</a></li>
+        <li><a href="/ko/guides/custom-cube-xmp-lut-iphone/">아이폰·맥에서 .cube 및 Lightroom .xmp LUT 불러오기 가이드</a></li>
+        <li><a href="/ko/guides/film-photo-manual-exif-batch/">필름 스캔 사진 수동 EXIF 입력 &amp; 최대 50장 일괄 흰 테두리 저장</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 PhotoBorder · <a href="https://nicerhythm.net/">NiceRhythm</a></span><span><a href="/ko/privacy/">개인정보 처리방침</a> · <a href="/ko/terms/">Pro 이용약관</a></span></footer>
+  </div>
+</body>
+</html>
