@@ -28,9 +28,10 @@
   <meta name="twitter:image" content="https://photoborder.net/assets/og-cover.jpg">
   <link rel="icon" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/app-icon.png">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
   <link rel="stylesheet" href="/assets/style.css">
   <script defer src="/assets/site.js"></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ทำไมรูปไม่มีข้อมูล EXIF? วิธีแก้และส่งรูปไม่ให้ค่ากล้องหาย","description":"แต่งรูปใส่กรอบขาวแล้วค่ากล้อง รูรับแสง สปีดชัตเตอร์ ISO ไม่ขึ้น? ดูสาเหตุที่ LINE, Messenger หรือการแคปจอลบค่า EXIF พร้อมวิธีส่งรูปต้นฉบับและกรอกค่ากล้องเอง","inLanguage":"th","datePublished":"2026-12-14","dateModified":"2026-12-14","image":"https://photoborder.net/assets/gallery/classic-white.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://photoborder.net/th/guides/why-photo-lost-exif/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"PhotoBorder","url":"https://photoborder.net/","logo":{"@type":"ImageObject","url":"https://photoborder.net/assets/app-icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ทำไมรูปไม่มีข้อมูล EXIF? วิธีแก้และส่งรูปไม่ให้ค่ากล้องหาย","description":"แต่งรูปใส่กรอบขาวแล้วค่ากล้อง รูรับแสง สปีดชัตเตอร์ ISO ไม่ขึ้น? ดูสาเหตุที่ LINE, Messenger หรือการแคปจอลบค่า EXIF พร้อมวิธีส่งรูปต้นฉบับและกรอกค่ากล้องเอง","inLanguage":"th","datePublished":"2026-12-18","dateModified":"2026-12-18","image":"https://photoborder.net/assets/gallery/classic-white.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://photoborder.net/th/guides/why-photo-lost-exif/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"PhotoBorder","url":"https://photoborder.net/","logo":{"@type":"ImageObject","url":"https://photoborder.net/assets/app-icon.png"}}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"PhotoBorder","item":"https://photoborder.net/th/"},{"@type":"ListItem","position":2,"name":"คู่มือ","item":"https://photoborder.net/th/guides/"},{"@type":"ListItem","position":3,"name":"ทำไมรูปไม่มีข้อมูล EXIF? วิธีแก้และส่งรูปไม่ให้ค่ากล้องหาย","item":"https://photoborder.net/th/guides/why-photo-lost-exif/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ส่งรูปผ่าน LINE ยังไงไม่ให้ EXIF หาย?","acceptedAnswer":{"@type":"Answer","text":"ให้กดเปิดโหมด Original (ต้นฉบับ) หรือส่งเป็นไฟล์เอกสาร แทนการส่งรูปภาพแบบย่อขนาดปกติ"}},{"@type":"Question","name":"ส่งออกจาก PhotoBorder แล้ว EXIF เดิมยังอยู่ไหม?","acceptedAnswer":{"@type":"Answer","text":"ยังอยู่ครบทั้งรุ่นกล้อง เลนส์ รูรับแสง ชัตเตอร์ และ ISO ส่วนพิกัด GPS จะเก็บเฉพาะเมื่อคุณเปิดสวิตช์ตำแหน่งเท่านั้น"}}]}</script>
 </head>
@@ -54,7 +55,11 @@
 
       <article class="card guide-article">
         <h1>ทำไมรูปไม่มีข้อมูล EXIF? วิธีแก้และส่งรูปไม่ให้ค่ากล้องหาย</h1>
-        <p class="meta">2026-12-14 · PhotoBorder</p>
+        <p class="meta">2026-12-18 · PhotoBorder</p>
+        <aside class="geo-tldr" aria-label="สรุปคำตอบ">
+          <span class="geo-tldr-label">สรุปคำตอบ</span>
+          <p>แก้ปัญหารุ่นกล้อง เลนส์ รูรับแสง และ ISO ไม่แสดงเมื่อแต่งรูปใส่กรอบขาว</p>
+        </aside>
         <figure class="guide-hero">
           <img src="/assets/gallery/classic-white.webp" alt="ทำไมรูปไม่มีข้อมูล EXIF? วิธีแก้และส่งรูปไม่ให้ค่ากล้องหาย" width="450" height="676">
         </figure>
@@ -97,6 +102,8 @@
         <li><a href="/th/guides/custom-cube-xmp-lut-iphone/">วิธีนำเข้าฟิลเตอร์ .cube และ Lightroom .xmp LUT บน iPhone &amp; Mac</a></li>
         <li><a href="/th/guides/film-photo-manual-exif-batch/">ใส่ชื่อกล้อง-ฟิล์มให้รูปฟิล์มสแกน และส่งออกกรอบขาวทีละ 50 รูป</a></li>
         <li><a href="/th/guides/social-media-export-size-no-compression/">คู่มือเลือกขนาดพิกเซลส่งออกลง Instagram / โซเชียลให้คมชัด ไม่โดนบีบอัด</a></li>
+        <li><a href="/th/guides/social-platform-compression-exif-benchmark/">ตารางเปรียบเทียบการบีบอัดภาพและค่า EXIF บนโซเชียลมีเดียปี 2026</a></li>
+        <li><a href="/th/guides/best-offline-exif-white-border-apps-2026/">เปรียบเทียบแอปใส่กรอบขาว EXIF แบบออฟไลน์ปี 2026 (iPhone, iPad &amp; Mac)</a></li>
         </ul>
       </section>
     </main>

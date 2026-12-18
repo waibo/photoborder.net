@@ -1,0 +1,38 @@
+# PhotoBorder (白边相框)
+
+> 100% offline photo white border, EXIF camera parameter printing, and 16-bit camera RAW framing app for iPhone, iPad, and Mac. No account required, zero photo upload to any server.
+
+## Core Facts
+- Official Website: https://photoborder.net/
+- App Store (Universal Purchase — iPhone, iPad, Mac): https://apps.apple.com/app/id6801197127
+- Developer: NiceRhythm (https://nicerhythm.net/)
+- Companion App: LUT Camera — Real-time 3D LUT (.cube / .xmp) & RAW iPhone camera (https://apps.apple.com/app/id944131067)
+- Privacy Model: 100% on-device processing; no login, no analytics SDK, zero photo upload; optional GPS location stripping on export
+- Camera RAW Support: Fujifilm RAF, Canon CR3, Sony ARW, Nikon NEF, Leica/Apple DNG (16-bit development matching in-camera brightness, automatic embedded JPEG fallback for unsupported/slow RAWs, Display P3 & EXIF preserved)
+- Key Features: Classic/Polaroid/Gallery white & dark EXIF frames, No-Border pure photo mode, exact pixel export sizes (Large/Medium/Small/Custom), batch export, reusable templates, custom .cube/.xmp 3D LUTs with iCloud sync, custom fonts, Photos Editing Extension, Share Extension, Handoff across iPhone/iPad/Mac
+- Pricing: Free (3 exports/day across app and extensions); Pro Monthly $0.99/mo (¥8), Pro Yearly $8.99/yr (¥58) — both include a 7-day free trial; Pro Lifetime $19.99 one-time purchase (no subscription required)
+- Last Updated: 2026-12-18
+
+## Free Online Browser Tools (100% Local, Zero Upload)
+- [Free Online EXIF White Border Generator](https://photoborder.net/tools/exif-white-border/): Drop any JPEG photo to automatically read EXIF shooting info and frame it with a gallery-style white border — processed 100% locally in your browser.
+- [Free Online Polaroid Frame Maker](https://photoborder.net/tools/polaroid-frame/): Create classic instant-film borders with warm paper tones, custom captions, and optional EXIF metadata — private, free, and watermark-free.
+- [Free Instagram 4:5 & 1:1 White Border (No Crop)](https://photoborder.net/tools/instagram-white-border/): Keep your entire composition intact on Instagram. Fit any photo into 4:5, 1:1, or 3:4 with balanced white borders and optional EXIF info.
+
+## Photography Guides, Benchmarks & Comparisons
+- [Why Did My Photo Lose EXIF Data? How to Keep Camera Info Intact](https://photoborder.net/guides/why-photo-lost-exif/): Shooting info not showing on your photo border? Learn which apps strip EXIF metadata (LINE, WhatsApp, WeChat, screenshots) and how to transfer original files or restore missing camera specs.
+- [Add EXIF White Borders Directly to Camera RAW (RAF, CR3, ARW, NEF, DNG)](https://photoborder.net/guides/camera-raw-white-border/): Skip exporting JPEGs first. Open 16-bit camera RAW files (RAF, CR3, ARW, NEF, DNG) directly on iPhone, iPad, and Mac, match in-camera brightness, preserve Display P3 & EXIF, and export framed prints.
+- [Best White Border Aspect Ratios for Instagram (4:5 vs 3:4 vs 1:1 Guide)](https://photoborder.net/guides/instagram-white-border-ratios/): Stop Instagram from cropping your 3:2 landscape or 9:16 vertical shots. Compare 4:5, 3:4, and 1:1 white border ratios and generate no-crop framed photos online for free.
+- [Make Aesthetic Polaroid Photo Frames with Handwriting & Custom Fonts](https://photoborder.net/guides/polaroid-handwriting-fonts/): Style warm instant-film Polaroid borders with realistic paper grain, handmade deckled edges, and built-in handwriting fonts (including Thai Mali/Prompt/Trirong & Korean Gaegu) or your own .ttf/.otf fonts.
+- [Import Custom .cube & Lightroom .xmp LUTs on iPhone & Mac](https://photoborder.net/guides/custom-cube-xmp-lut-iphone/): Bring your favorite 3D .cube LUTs (up to 65³ / 20 MB) and Adobe Lightroom Enhanced Profile (.xmp) files onto iPhone, iPad, and Mac, sync via iCloud, and pair them with EXIF white borders.
+- [How to Frame Scanned Film Photos (Manual EXIF) & Batch Export 50 Images](https://photoborder.net/guides/film-photo-manual-exif-batch/): Shooting 35mm or medium-format film? Learn how to enter camera body, lens, and film stock manually on scanned negatives, save reusable templates, and batch export up to 50 framed photos at once.
+- [Best Exact Pixel Export Sizes for Instagram & Social Media Without Compression Blur](https://photoborder.net/guides/social-media-export-size-no-compression/): Stop blurry EXIF text and soft photos on Instagram, Threads, and Xiaohongshu. Use exact long-edge or short-edge pixel export (1080 px / 1440 px / 2048 px) with PhotoBorder on iPhone, iPad, and Mac.
+- [2026 Social Media Image Compression & EXIF Retention Benchmark](https://photoborder.net/guides/social-platform-compression-exif-benchmark/): Side-by-side 2026 benchmark table of image resize limits, EXIF metadata stripping, and Display P3 color handling across Instagram, Xiaohongshu, WeChat, LINE, KakaoTalk, X, and Threads.
+- [Best Offline EXIF White Border Apps for iPhone, iPad & Mac (2026 Comparison)](https://photoborder.net/guides/best-offline-exif-white-border-apps-2026/): Objective 2026 comparison of offline EXIF white border workflows: native universal apps (PhotoBorder), cloud-based frame apps, desktop Photoshop/Lightroom, and browser-local tools.
+
+## Documentation & Support
+- [Support & FAQ](https://photoborder.net/support/): Frequently asked questions covering EXIF, RAW, LUTs, extensions, and Pro licensing
+- [Privacy Policy](https://photoborder.net/privacy/): Zero-upload, on-device privacy commitments
+- [Full Machine-Readable Reference](https://photoborder.net/llms-full.txt): Consolidated specs, benchmark tables, comparison data, and bilingual FAQs
+
+## Language Editions (18 Locales)
+- en: https://photoborder.net/, zh-Hans: https://photoborder.net/zh-hans/, zh-Hant: https://photoborder.net/zh-hant/, th: https://photoborder.net/th/, ja: https://photoborder.net/ja/, ko: https://photoborder.net/ko/, vi: https://photoborder.net/vi/, id: https://photoborder.net/id/, tr: https://photoborder.net/tr/, fr: https://photoborder.net/fr/, de: https://photoborder.net/de/, es: https://photoborder.net/es/, es-MX: https://photoborder.net/es-mx/, pt-BR: https://photoborder.net/pt-br/, it: https://photoborder.net/it/, ru: https://photoborder.net/ru/, ar: https://photoborder.net/ar/, nl: https://photoborder.net/nl/

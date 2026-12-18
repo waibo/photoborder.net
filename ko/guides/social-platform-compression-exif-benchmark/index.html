@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 SNS 이미지 압축 및 EXIF 유지 실측 비교표 (인스타그램·카카오톡·라인·X·스레드) | PhotoBorder</title>
+  <meta name="description" content="인스타그램, 카카오톡, 라인, X, 스레드, 샤오홍슈의 리사이즈 한계, EXIF 삭제 여부, Display P3 지원과 흰 테두리 글씨가 깨지지 않는 최적 내보내기 픽셀 비교표.">
+  <meta name="google-site-verification" content="Rt8OCb2EooQslVCG9Jaet_7uPYm05JE1Eoe8-5gX-HA">
+  <link rel="canonical" href="https://photoborder.net/ko/guides/social-platform-compression-exif-benchmark/">
+  <link rel="alternate" hreflang="en" href="https://photoborder.net/guides/social-platform-compression-exif-benchmark/">
+  <link rel="alternate" hreflang="th" href="https://photoborder.net/th/guides/social-platform-compression-exif-benchmark/">
+  <link rel="alternate" hreflang="ja" href="https://photoborder.net/ja/guides/social-platform-compression-exif-benchmark/">
+  <link rel="alternate" hreflang="ko" href="https://photoborder.net/ko/guides/social-platform-compression-exif-benchmark/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://photoborder.net/zh-hans/guides/social-platform-compression-exif-benchmark/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://photoborder.net/zh-hant/guides/social-platform-compression-exif-benchmark/">
+  <link rel="alternate" hreflang="x-default" href="https://photoborder.net/guides/social-platform-compression-exif-benchmark/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PhotoBorder">
+  <meta property="og:title" content="2026 SNS 이미지 압축 및 EXIF 유지 실측 비교표 (인스타그램·카카오톡·라인·X·스레드) | PhotoBorder">
+  <meta property="og:description" content="인스타그램, 카카오톡, 라인, X, 스레드, 샤오홍슈의 리사이즈 한계, EXIF 삭제 여부, Display P3 지원과 흰 테두리 글씨가 깨지지 않는 최적 내보내기 픽셀 비교표.">
+  <meta property="og:url" content="https://photoborder.net/ko/guides/social-platform-compression-exif-benchmark/">
+  <meta property="og:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2026 SNS 이미지 압축 및 EXIF 유지 실측 비교표 (인스타그램·카카오톡·라인·X·스레드) | PhotoBorder">
+  <meta name="twitter:description" content="인스타그램, 카카오톡, 라인, X, 스레드, 샤오홍슈의 리사이즈 한계, EXIF 삭제 여부, Display P3 지원과 흰 테두리 글씨가 깨지지 않는 최적 내보내기 픽셀 비교표.">
+  <meta name="twitter:image" content="https://photoborder.net/assets/og-cover.jpg">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/app-icon.png">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 SNS·메신저 이미지 압축 및 EXIF 유지 실측 벤치마크","description":"인스타그램, 카카오톡, 라인, X, 스레드, 샤오홍슈의 리사이즈 한계, EXIF 삭제 여부, Display P3 지원과 흰 테두리 글씨가 깨지지 않는 최적 내보내기 픽셀 비교표.","inLanguage":"ko","datePublished":"2026-12-18","dateModified":"2026-12-18","image":"https://photoborder.net/assets/gallery/classic-white.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://photoborder.net/ko/guides/social-platform-compression-exif-benchmark/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"PhotoBorder","url":"https://photoborder.net/","logo":{"@type":"ImageObject","url":"https://photoborder.net/assets/app-icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"포토보더","item":"https://photoborder.net/ko/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://photoborder.net/ko/guides/"},{"@type":"ListItem","position":3,"name":"2026 SNS·메신저 이미지 압축 및 EXIF 유지 실측 벤치마크","item":"https://photoborder.net/ko/guides/social-platform-compression-exif-benchmark/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"2026 SNS·메신저 이미지 압축 및 EXIF 유지 실측 벤치마크","description":"인스타그램, 카카오톡, 라인, X, 스레드, 샤오홍슈의 리사이즈 한계, EXIF 삭제 여부, Display P3 지원과 흰 테두리 글씨가 깨지지 않는 최적 내보내기 픽셀 비교표.","url":"https://photoborder.net/ko/guides/social-platform-compression-exif-benchmark/","inLanguage":"ko","datePublished":"2026-12-18","dateModified":"2026-12-18","creator":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"variableMeasured":["Platform maximum pixel dimension before recompression","EXIF camera metadata preservation vs stripping","Display P3 wide color gamut handling","Recommended pre-upload export dimension"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"카카오톡으로 받은 사진에 EXIF가 없는 이유는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"카카오톡 기본 화질 전송은 용량을 줄이기 위해 이미지를 재압축하며 EXIF를 삭제합니다. 사진 화질을 '원본'으로 설정해 보내면 EXIF가 유지됩니다."}},{"@type":"Question","name":"인스타그램에 올리면 EXIF 메타데이터가 남나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 인스타그램은 업로드 시 EXIF를 모두 삭제하므로, 촬영 정보를 보여주려면 흰 테두리에 미리 인쇄해 올려야 합니다."}},{"@type":"Question","name":"원본 고화소 대신 1080 px로 줄여 올리면 정말 더 선명한가요?","acceptedAnswer":{"@type":"Answer","text":"네. 기기에서 고품질로 1080 px에 맞춰 저장하면 인스타그램 서버의 강제 축소를 피해 EXIF 작은 글씨가 훨씬 또렷합니다."}},{"@type":"Question","name":"카메라 정보만 남기고 GPS 위치 정보는 지울 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. PhotoBorder는 100% 기기 내 오프라인으로 동작하며 내보내기 시 위치 정보만 따로 끌 수 있습니다."}}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/ko/"><img src="/assets/app-icon.png" alt="PhotoBorder" width="28" height="28"><span>포토보더</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/ko/tools/exif-white-border/">EXIF 흰 테두리</a>
+          <a href="/ko/guides/" class="active">가이드</a>
+          <a href="/ko/support/">도움말 및 지원</a>
+        </nav>
+        <select id="pb-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/guides/social-platform-compression-exif-benchmark/">English</option><option value="/zh-hans/guides/social-platform-compression-exif-benchmark/">简体中文</option><option value="/zh-hant/guides/social-platform-compression-exif-benchmark/">繁體中文</option><option value="/th/guides/social-platform-compression-exif-benchmark/">ไทย</option><option value="/ja/guides/social-platform-compression-exif-benchmark/">日本語</option><option value="/ko/guides/social-platform-compression-exif-benchmark/" selected>한국어</option><option value="/vi/">Tiếng Việt</option><option value="/id/">Bahasa Indonesia</option><option value="/tr/">Türkçe</option><option value="/fr/">Français</option><option value="/de/">Deutsch</option><option value="/es/">Español (España)</option><option value="/es-mx/">Español (México)</option><option value="/pt-br/">Português (Brasil)</option><option value="/it/">Italiano</option><option value="/ru/">Русский</option><option value="/ar/">العربية</option><option value="/nl/">Nederlands</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/ko/">포토보더</a> › <a href="/ko/guides/">가이드</a> › <span>2026 SNS·메신저 이미지 압축 및 EXIF 유지 실측 벤치마크</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>2026 SNS·메신저 이미지 압축 및 EXIF 유지 실측 벤치마크</h1>
+        <p class="meta">2026-12-18 · 포토보더</p>
+        <aside class="geo-tldr" aria-label="핵심 요약">
+          <span class="geo-tldr-label">핵심 요약</span>
+          <p>인스타그램·X·스레드는 업로드 시 EXIF를 삭제하고 큰 사진을 강제 압축합니다. 카카오톡과 라인은 &#x27;원본&#x27; 화질로 보내야 EXIF가 유지되며, 피드 업로드 전 기기에서 짧은 변 1080 px 또는 긴 변 2048 px로 정확히 저장하는 것이 가장 선명합니다.</p>
+        </aside>
+        <figure class="guide-hero">
+          <img src="/assets/gallery/classic-white.webp" alt="2026 SNS·메신저 이미지 압축 및 EXIF 유지 실측 벤치마크" width="450" height="676">
+        </figure>
+      <p>카메라로 찍은 고화소 사진을 그대로 공유하면 <strong>EXIF 촬영 정보가 사라지거나</strong> 서버 재압축으로 <strong>흰 테두리 안의 EXIF 글씨까지 흐려지는</strong> 문제가 자주 생깁니다. 2026년 기준 주요 플랫폼 8곳의 실제 압축 기준을 한 표로 정리했습니다.</p>
+
+      <h2>2026 주요 SNS·메신저 압축 및 EXIF 유지 비교표</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>플랫폼 / 전송 모드</th>
+              <th>리사이즈 기준</th>
+              <th>EXIF 유지 여부</th>
+              <th>Display P3</th>
+              <th>권장 내보내기 크기</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>인스타그램 피드 (4:5)</strong></td><td><code>1080 × 1350 px</code></td><td>업로드 시 삭제</td><td>iOS 지원</td><td>짧은 변 <code>1080 px</code></td></tr>
+            <tr><td><strong>인스타그램 그리드 (3:4)</strong></td><td><code>1080 × 1440 px</code></td><td>업로드 시 삭제</td><td>지원</td><td>짧은 변 <code>1080 px</code></td></tr>
+            <tr><td><strong>카카오톡 (일반 vs 원본)</strong></td><td>일반 약 <code>1440 px</code> · 원본 원해상도</td><td>일반 삭제 · <strong>원본</strong> 유지</td><td>원본 유지</td><td>사진 화질 <strong>원본</strong> 선택</td></tr>
+            <tr><td><strong>라인 (일반 vs 원본)</strong></td><td>일반 약 <code>1477 px</code> · 원본 원해상도</td><td>일반 삭제 · <strong>원본</strong> 유지</td><td>원본 유지</td><td>전송 시 <strong>원본</strong> 체크</td></tr>
+            <tr><td><strong>X (트위터)</strong></td><td>긴 변 최대 <code>4096 px</code> (피드 약 <code>2048 px</code>)</td><td>업로드 시 삭제</td><td>지원</td><td>긴 변 <code>2048 px</code></td></tr>
+            <tr><td><strong>스레드 (Threads)</strong></td><td>긴 변 약 <code>1440–2048 px</code></td><td>업로드 시 삭제</td><td>지원</td><td>긴 변 <code>2048 px</code></td></tr>
+            <tr><td><strong>샤오홍슈 / 위챗</strong></td><td>샤오홍슈 <code>1080–1440 px</code></td><td>피드 삭제 (위챗 파일 전송 시 유지)</td><td>샤오홍슈 지원</td><td>짧은 변 <code>1080–1440 px</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>화질 저하와 GPS 위치 노출을 동시에 막는 방법</h2>
+      <p><strong>PhotoBorder</strong>(iPhone·iPad·Mac 공용, 100% 오프라인)에서 내보내기 › 사용자 지정으로 짧은 변 <code>1080 px</code> 또는 긴 변 <code>2048 px</code>를 입력하고 위치 정보 포함을 끄면, GPS는 안전하게 제거하면서 카메라 EXIF는 흰 테두리에 선명하게 담을 수 있습니다. 브라우저에서 바로 시험하려면 <a href="/ko/tools/instagram-white-border/">무료 온라인 흰 테두리 도구</a>를 사용해 보세요.</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id6801197127?pt=1155883&ct=web_ko_geo_bench_cmp&mt=8" target="_blank" rel="noopener">App Store에서 다운로드</a>
+          <a class="button secondary" href="/ko/tools/instagram-white-border/">무료 온라인 도구 써보기 →</a>
+        </div>
+
+        <h2>자주 묻는 질문</h2>
+        <h3>카카오톡으로 받은 사진에 EXIF가 없는 이유는 무엇인가요?</h3>
+        <p>카카오톡 기본 화질 전송은 용량을 줄이기 위해 이미지를 재압축하며 EXIF를 삭제합니다. 사진 화질을 &#x27;원본&#x27;으로 설정해 보내면 EXIF가 유지됩니다.</p>
+        <h3>인스타그램에 올리면 EXIF 메타데이터가 남나요?</h3>
+        <p>아니요. 인스타그램은 업로드 시 EXIF를 모두 삭제하므로, 촬영 정보를 보여주려면 흰 테두리에 미리 인쇄해 올려야 합니다.</p>
+        <h3>원본 고화소 대신 1080 px로 줄여 올리면 정말 더 선명한가요?</h3>
+        <p>네. 기기에서 고품질로 1080 px에 맞춰 저장하면 인스타그램 서버의 강제 축소를 피해 EXIF 작은 글씨가 훨씬 또렷합니다.</p>
+        <h3>카메라 정보만 남기고 GPS 위치 정보는 지울 수 있나요?</h3>
+        <p>네. PhotoBorder는 100% 기기 내 오프라인으로 동작하며 내보내기 시 위치 정보만 따로 끌 수 있습니다.</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">관련 가이드</h2>
+        <ul>
+        <li><a href="/ko/guides/why-photo-lost-exif/">사진 EXIF 촬영 정보가 사라지는 이유와 원본 유지 방법</a></li>
+        <li><a href="/ko/guides/camera-raw-white-border/">카메라 RAW(RAF / CR3 / ARW / NEF / DNG) 바로 열어 EXIF 흰 테두리 만들기</a></li>
+        <li><a href="/ko/guides/instagram-white-border-ratios/">인스타그램 안 잘리게 흰 테두리 넣는 최적 비율 가이드 (4:5 / 3:4 / 1:1)</a></li>
+        <li><a href="/ko/guides/polaroid-handwriting-fonts/">한글 손글씨 폰트로 감성 폴라로이드 사진 프레임 만들기</a></li>
+        <li><a href="/ko/guides/custom-cube-xmp-lut-iphone/">아이폰·맥에서 .cube 및 Lightroom .xmp LUT 불러오기 가이드</a></li>
+        <li><a href="/ko/guides/film-photo-manual-exif-batch/">필름 스캔 사진 수동 EXIF 입력 &amp; 최대 50장 일괄 흰 테두리 저장</a></li>
+        <li><a href="/ko/guides/social-media-export-size-no-compression/">인스타그램 화질 깨짐 없이 EXIF 흰 테두리 사진을 저장하는 최적 픽셀 가이드</a></li>
+        <li><a href="/ko/guides/best-offline-exif-white-border-apps-2026/">2026 오프라인 EXIF 흰 테두리 앱 비교 가이드 (iPhone · iPad · Mac)</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 PhotoBorder · <a href="https://nicerhythm.net/">NiceRhythm</a></span><span><a href="/ko/privacy/">개인정보 처리방침</a> · <a href="/ko/terms/">Pro 이용약관</a></span></footer>
+  </div>
+</body>
+</html>

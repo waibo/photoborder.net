@@ -1,0 +1,382 @@
+# PhotoBorder (白边相框)
+
+> 100% offline photo white border, EXIF camera parameter printing, and 16-bit camera RAW framing app for iPhone, iPad, and Mac. No account required, zero photo upload to any server.
+
+## Core Facts
+- Official Website: https://photoborder.net/
+- App Store (Universal Purchase — iPhone, iPad, Mac): https://apps.apple.com/app/id6801197127
+- Developer: NiceRhythm (https://nicerhythm.net/)
+- Companion App: LUT Camera — Real-time 3D LUT (.cube / .xmp) & RAW iPhone camera (https://apps.apple.com/app/id944131067)
+- Privacy Model: 100% on-device processing; no login, no analytics SDK, zero photo upload; optional GPS location stripping on export
+- Camera RAW Support: Fujifilm RAF, Canon CR3, Sony ARW, Nikon NEF, Leica/Apple DNG (16-bit development matching in-camera brightness, automatic embedded JPEG fallback for unsupported/slow RAWs, Display P3 & EXIF preserved)
+- Key Features: Classic/Polaroid/Gallery white & dark EXIF frames, No-Border pure photo mode, exact pixel export sizes (Large/Medium/Small/Custom), batch export, reusable templates, custom .cube/.xmp 3D LUTs with iCloud sync, custom fonts, Photos Editing Extension, Share Extension, Handoff across iPhone/iPad/Mac
+- Pricing: Free (3 exports/day across app and extensions); Pro Monthly $0.99/mo (¥8), Pro Yearly $8.99/yr (¥58) — both include a 7-day free trial; Pro Lifetime $19.99 one-time purchase (no subscription required)
+- Last Updated: 2026-12-18
+
+## Free Online Browser Tools (100% Local, Zero Upload)
+- [Free Online EXIF White Border Generator](https://photoborder.net/tools/exif-white-border/): Drop any JPEG photo to automatically read EXIF shooting info and frame it with a gallery-style white border — processed 100% locally in your browser.
+- [Free Online Polaroid Frame Maker](https://photoborder.net/tools/polaroid-frame/): Create classic instant-film borders with warm paper tones, custom captions, and optional EXIF metadata — private, free, and watermark-free.
+- [Free Instagram 4:5 & 1:1 White Border (No Crop)](https://photoborder.net/tools/instagram-white-border/): Keep your entire composition intact on Instagram. Fit any photo into 4:5, 1:1, or 3:4 with balanced white borders and optional EXIF info.
+
+## Photography Guides, Benchmarks & Comparisons
+- [Why Did My Photo Lose EXIF Data? How to Keep Camera Info Intact](https://photoborder.net/guides/why-photo-lost-exif/): Shooting info not showing on your photo border? Learn which apps strip EXIF metadata (LINE, WhatsApp, WeChat, screenshots) and how to transfer original files or restore missing camera specs.
+- [Add EXIF White Borders Directly to Camera RAW (RAF, CR3, ARW, NEF, DNG)](https://photoborder.net/guides/camera-raw-white-border/): Skip exporting JPEGs first. Open 16-bit camera RAW files (RAF, CR3, ARW, NEF, DNG) directly on iPhone, iPad, and Mac, match in-camera brightness, preserve Display P3 & EXIF, and export framed prints.
+- [Best White Border Aspect Ratios for Instagram (4:5 vs 3:4 vs 1:1 Guide)](https://photoborder.net/guides/instagram-white-border-ratios/): Stop Instagram from cropping your 3:2 landscape or 9:16 vertical shots. Compare 4:5, 3:4, and 1:1 white border ratios and generate no-crop framed photos online for free.
+- [Make Aesthetic Polaroid Photo Frames with Handwriting & Custom Fonts](https://photoborder.net/guides/polaroid-handwriting-fonts/): Style warm instant-film Polaroid borders with realistic paper grain, handmade deckled edges, and built-in handwriting fonts (including Thai Mali/Prompt/Trirong & Korean Gaegu) or your own .ttf/.otf fonts.
+- [Import Custom .cube & Lightroom .xmp LUTs on iPhone & Mac](https://photoborder.net/guides/custom-cube-xmp-lut-iphone/): Bring your favorite 3D .cube LUTs (up to 65³ / 20 MB) and Adobe Lightroom Enhanced Profile (.xmp) files onto iPhone, iPad, and Mac, sync via iCloud, and pair them with EXIF white borders.
+- [How to Frame Scanned Film Photos (Manual EXIF) & Batch Export 50 Images](https://photoborder.net/guides/film-photo-manual-exif-batch/): Shooting 35mm or medium-format film? Learn how to enter camera body, lens, and film stock manually on scanned negatives, save reusable templates, and batch export up to 50 framed photos at once.
+- [Best Exact Pixel Export Sizes for Instagram & Social Media Without Compression Blur](https://photoborder.net/guides/social-media-export-size-no-compression/): Stop blurry EXIF text and soft photos on Instagram, Threads, and Xiaohongshu. Use exact long-edge or short-edge pixel export (1080 px / 1440 px / 2048 px) with PhotoBorder on iPhone, iPad, and Mac.
+- [2026 Social Media Image Compression & EXIF Retention Benchmark](https://photoborder.net/guides/social-platform-compression-exif-benchmark/): Side-by-side 2026 benchmark table of image resize limits, EXIF metadata stripping, and Display P3 color handling across Instagram, Xiaohongshu, WeChat, LINE, KakaoTalk, X, and Threads.
+- [Best Offline EXIF White Border Apps for iPhone, iPad & Mac (2026 Comparison)](https://photoborder.net/guides/best-offline-exif-white-border-apps-2026/): Objective 2026 comparison of offline EXIF white border workflows: native universal apps (PhotoBorder), cloud-based frame apps, desktop Photoshop/Lightroom, and browser-local tools.
+
+## Documentation & Support
+- [Support & FAQ](https://photoborder.net/support/): Frequently asked questions covering EXIF, RAW, LUTs, extensions, and Pro licensing
+- [Privacy Policy](https://photoborder.net/privacy/): Zero-upload, on-device privacy commitments
+- [Full Machine-Readable Reference](https://photoborder.net/llms-full.txt): Consolidated specs, benchmark tables, comparison data, and bilingual FAQs
+
+## Language Editions (18 Locales)
+- en: https://photoborder.net/, zh-Hans: https://photoborder.net/zh-hans/, zh-Hant: https://photoborder.net/zh-hant/, th: https://photoborder.net/th/, ja: https://photoborder.net/ja/, ko: https://photoborder.net/ko/, vi: https://photoborder.net/vi/, id: https://photoborder.net/id/, tr: https://photoborder.net/tr/, fr: https://photoborder.net/fr/, de: https://photoborder.net/de/, es: https://photoborder.net/es/, es-MX: https://photoborder.net/es-mx/, pt-BR: https://photoborder.net/pt-br/, it: https://photoborder.net/it/, ru: https://photoborder.net/ru/, ar: https://photoborder.net/ar/, nl: https://photoborder.net/nl/
+
+
+---
+
+## Detailed Guides & Benchmark Summaries (English)
+
+### Why Did My Photo Lose EXIF Data? How to Keep Camera Info Intact
+URL: https://photoborder.net/guides/why-photo-lost-exif/
+Summary: Fix missing camera model, lens, aperture, shutter speed, and ISO when framing photos.
+
+- Q: Does AirDrop preserve EXIF metadata?
+  A: Yes. AirDrop preserves full camera EXIF data automatically; enabling “All Photos Data” also keeps original edits and GPS if needed.
+
+- Q: Does PhotoBorder keep EXIF when exporting framed photos?
+  A: Yes. Exported JPEG, HEIC, and PNG files retain original EXIF metadata, while GPS location is kept only when you explicitly turn Location on.
+
+### Add EXIF White Borders Directly to Camera RAW (RAF, CR3, ARW, NEF, DNG)
+URL: https://photoborder.net/guides/camera-raw-white-border/
+Summary: 16-bit RAW development + EXIF white border workflow on iPhone & Mac without desktop round-trips.
+
+- Q: Can I export a RAW photo using Camera Original look for free?
+  A: Yes. Camera Original counts toward the 3 free daily exports in PhotoBorder; exporting with additional brand-specific RAW styles or custom LUTs on RAW requires Pro.
+
+- Q: Does RAW development happen on a server?
+  A: No. All 16-bit RAW decoding, color alignment, and framing run 100% locally on your iPhone, iPad, or Mac.
+
+### Best White Border Aspect Ratios for Instagram (4:5 vs 3:4 vs 1:1 Guide)
+URL: https://photoborder.net/guides/instagram-white-border-ratios/
+Summary: Pick the exact canvas ratio so landscape and portrait photos look cohesive in your Instagram grid.
+
+- Q: Does adding a white border reduce image sharpness on Instagram?
+  A: Exporting at high resolution (at least 1080px wide, or full resolution in PhotoBorder) ensures Instagram’s compression keeps both your photo and crisp EXIF text razor sharp.
+
+### Make Aesthetic Polaroid Photo Frames with Handwriting & Custom Fonts
+URL: https://photoborder.net/guides/polaroid-handwriting-fonts/
+Summary: Create tactile instant-film prints with real paper grain and multi-language handwriting fonts.
+
+- Q: Do Thai and Korean captions wrap cleanly on multiple lines?
+  A: Yes. PhotoBorder wraps multi-line captions automatically at a steady font size with generous line height so Thai upper vowels and tone marks never clip.
+
+### Import Custom .cube & Lightroom .xmp LUTs on iPhone & Mac
+URL: https://photoborder.net/guides/custom-cube-xmp-lut-iphone/
+Summary: One local workflow for film grading with .cube / .xmp LUTs + gallery EXIF framing.
+
+- Q: Can I try a custom .cube or .xmp LUT for free?
+  A: Yes. The free version includes 1 custom LUT slot (replaceable anytime), and Pro unlocks up to 50 synced via iCloud.
+
+### How to Frame Scanned Film Photos (Manual EXIF) & Batch Export 50 Images
+URL: https://photoborder.net/guides/film-photo-manual-exif-batch/
+Summary: Complete analog film workflow: manual camera/lens specs + 1-tap template batch export.
+
+- Q: How many photos can I batch export at once in PhotoBorder Pro?
+  A: Up to 50 photos per batch using any saved template, on both iPhone/iPad and Mac.
+
+### Best Exact Pixel Export Sizes for Instagram & Social Media Without Compression Blur
+URL: https://photoborder.net/guides/social-media-export-size-no-compression/
+Summary: Platform-by-platform pixel cheat sheet + exact short-edge 1080 px export workflow to keep white borders and EXIF text razor sharp.
+
+- Q: Should I set Long Edge or Short Edge for Instagram 4:5 photos?
+  A: Set Short Edge to 1080 px. For a 4:5 portrait canvas, PhotoBorder automatically calculates 1080 × 1350 px and outputs those exact pixel dimensions.
+
+- Q: Why does resizing before upload look sharper than uploading a 6000 px original?
+  A: When you export at the platform's target pixel width using high-quality on-device scaling, the server skips heavy downscaling—keeping fine photo detail and small EXIF text noticeably cleaner.
+
+### 2026 Social Media Image Compression & EXIF Retention Benchmark
+URL: https://photoborder.net/guides/social-platform-compression-exif-benchmark/
+Summary: Instagram, X, Threads, Xiaohongshu, and WeChat Moments all strip EXIF metadata on upload and downscale oversized photos aggressively. Sending via LINE Original, KakaoTalk Original, or WeChat Original File preserves EXIF—or print EXIF onto a white border beforehand at 1080–2048 px on-device to prevent blurry text.
+
+- Q: Does Instagram keep camera EXIF metadata in 2026?
+  A: No. Instagram strips all EXIF tags (camera, lens, shutter, GPS) during upload. To show shooting parameters, print them onto a white border before posting.
+
+- Q: Why did my photo lose EXIF after sending it on LINE, WeChat, or KakaoTalk?
+  A: Standard chat transfer recompresses images and strips EXIF to save bandwidth. Turn on the Original quality toggle—or send via File/AirDrop—to keep full EXIF metadata.
+
+- Q: What is the sharpest export size for Instagram 4:5 white-border photos?
+  A: Export with the short edge set to exactly 1080 px (1080 × 1350 px for 4:5). This avoids Instagram's server-side downscaling and keeps fine EXIF typography crisp.
+
+- Q: Can I keep camera EXIF while removing GPS location before posting?
+  A: Yes. PhotoBorder processes photos 100% on-device, prints or retains camera EXIF, and provides a one-tap toggle to strip GPS coordinates on export.
+
+### Best Offline EXIF White Border Apps for iPhone, iPad & Mac (2026 Comparison)
+URL: https://photoborder.net/guides/best-offline-exif-white-border-apps-2026/
+Summary: If you want 100% offline processing, native 16-bit camera RAW (RAF/CR3/ARW/NEF/DNG), exact pixel export, and one Universal Purchase across iPhone, iPad, and Mac with a $19.99 one-time lifetime option, PhotoBorder is built specifically for that workflow. For heavy multi-layer retouching use Photoshop/Lightroom; for quick single-photo desktop tests use a browser-local tool.
+
+- Q: Which EXIF white border app works 100% offline without uploading photos?
+  A: PhotoBorder processes every photo completely on-device on iPhone, iPad, and Mac with no account, no analytics SDK, and zero server uploads.
+
+- Q: Is there an EXIF white border app with a one-time lifetime purchase instead of a subscription?
+  A: Yes. PhotoBorder includes 3 free exports per day and offers a $19.99 one-time Lifetime unlock alongside $0.99/month and $8.99/year plans—all Universal across iPhone, iPad, and Mac.
+
+- Q: Can PhotoBorder add white borders directly to Fujifilm RAF, Canon CR3, or Sony ARW files?
+  A: Yes. PhotoBorder imports camera RAW files (RAF, CR3, ARW, NEF, DNG) from Photos or Files, develops them in 16-bit matching in-camera brightness, and preserves EXIF and Display P3.
+
+- Q: Can I try EXIF white borders free without installing an app?
+  A: Yes. You can test classic white borders, Instagram 4:5 ratios, and Polaroid frames directly in your browser at photoborder.net/tools/exif-white-border/ with zero photo uploads.
+
+
+---
+
+## 核心指南与实测摘要（简体中文）
+
+### 为什么照片读不到 EXIF 参数？传图不丢拍摄信息完全指南
+URL: https://photoborder.net/zh-hans/guides/why-photo-lost-exif/
+结论：排查照片缺少 EXIF 的 5 个常见原因，掌握相机/手机传图保留完整参数的正确做法。
+
+- 问：微信发原图会保留 EXIF 吗？
+  答：部分版本微信即使选原图也可能擦除部分字段；摄影作品建议用 AirDrop、网盘原文件或读卡器传输。
+
+- 问：白边相框导出后会保留原照片的 EXIF 吗？
+  答：会。导出 JPEG、HEIC、PNG 均完整保留原始 EXIF，GPS 位置信息仅在你主动开启「位置」开关时写入。
+
+### 相机 RAW（RAF / CR3 / ARW / NEF / DNG）直出加 EXIF 白边框工作流
+URL: https://photoborder.net/zh-hans/guides/camera-raw-white-border/
+结论：省去转 JPG 中间步骤：iPhone / Mac 直读 5 大相机 RAW 格式并 16 位显影加白边。
+
+- 问：用 RAW 的「机内原片」导出需要付费吗？
+  答：不需要。「机内原片」可直接计入每日 3 次免费导出额度；保留其他 RAW 专属风格或在 RAW 上叠加自定义 LUT 需要 Pro。
+
+- 问：Mac 版也支持直接拖入 RAW 文件吗？
+  答：支持。原生 macOS 14+ 版本可直接从访达拖放或右键「打开方式」进入白边相框。
+
+### Instagram 与小红书照片白边框最佳画布比例指南（4:5 / 3:4 / 1:1）
+URL: https://photoborder.net/zh-hans/guides/instagram-white-border-ratios/
+结论：横片与竖片混发不再被社交平台暴力裁切，一套画布比例搞定高级感主页。
+
+- 问：小红书多图既有横图又有竖图，统一成什么比例最好？
+  答：统一导出为 3:4 白边框画布最稳妥，首图不裁切且翻页观感一致。
+
+### 拍立得相纸质感 + 手写字体：让旅行照片自带胶片温度
+URL: https://photoborder.net/zh-hans/guides/polaroid-handwriting-fonts/
+结论：从纸张底色、纸纹颗粒到手写字体导入，打造像实体暗房相纸一样的拍立得成图。
+
+- 问：导入的自定义中文字体会被安装到系统里吗？
+  答：不会，字体仅保存在 PhotoBorder App 沙盒内并通过你的个人 iCloud 同步，安全干净。
+
+### 在 iPhone 与 Mac 上导入自定义 .cube / .xmp 胶片 LUT 并加白边
+URL: https://photoborder.net/zh-hans/guides/custom-cube-xmp-lut-iphone/
+结论：把电脑里的 .cube 与 Lightroom .xmp 胶片配方带到手机上，调色加白边一步完成。
+
+- 问：免费版可以导入自定义 LUT 吗？
+  答：可以，免费版包含 1 个自定义 LUT 名额且随时可替换，Pro 最高支持 50 个并 iCloud 同步。
+
+### 胶片扫描照片手填参数 & 整卷批量导出 50 张白边实战
+URL: https://photoborder.net/zh-hans/guides/film-photo-manual-exif-batch/
+结论：胶片党专属流程：手填机身与胶卷信息 + 模板一键批量导出整卷 36 张。
+
+- 问：一次最多能批量导出多少张？
+  答：白边相框 Pro 支持套用模板一次批量导出最多 50 张照片，iPhone、iPad 与 Mac 均支持。
+
+### 小红书、朋友圈与 Instagram 发图防压缩：最佳自定义导出像素尺寸指南
+URL: https://photoborder.net/zh-hans/guides/social-media-export-size-no-compression/
+结论：告别平台暴力二次压缩：小红书、朋友圈、Instagram 防糊像素速查表与短边精确导出实操。
+
+- 问：小红书 3:4 竖图应该按长边还是短边输入？
+  答：建议直接选「短边」输入 1080（或 1440），白边相框会自动换算成 1080 × 1440（或 1440 × 1920）并按该像素精确输出。
+
+- 问：为什么先自己缩到 1080 / 1440 再发，反而比直接发 6000 px 原图更清晰？
+  答：本机高画质缩放能保留锐利边缘与清晰小字；直接传超大原图会触发平台服务器的高压二次重采样，尤其容易把白边里的 EXIF 细字体压糊。
+
+### 2026 社交平台图片压缩与 EXIF 保留实测报告
+URL: https://photoborder.net/zh-hans/guides/social-platform-compression-exif-benchmark/
+结论：小红书、微信朋友圈、Instagram、X 与 Threads 在上传时都会清除文件 EXIF 并对超大图进行服务器二次压缩；微信「文件」发送、LINE/KakaoTalk 开启「原图」可保留 EXIF。发社媒前在本机按短边 1080/1440 px 或长边 2048 px 精确导出并把参数印在白边上，清晰度最高。
+
+- 问：小红书和微信朋友圈会保留照片的 EXIF 参数吗？
+  答：不会。两者在发布时都会出于隐私与体积考量清除文件 EXIF，想展示器材参数需提前通过白边相框印在边框上。
+
+- 问：为什么微信勾选了「原图」有时候还是丢了 EXIF？
+  答：微信客户端在不同系统版本下对相册原图仍可能重新打包剥离部分 EXIF 或色彩配置；传相机原片或 RAW 建议走微信「文件」或 AirDrop。
+
+- 问：小红书 3:4 竖图导出选短边 1080 还是 1440 更好？
+  答：日常发图短边 1080 px（1080×1440）最稳妥不易被二次压缩；如果照片本身细节丰富且希望高清大图放大查看，可用短边 1440 px（1440×1920）。
+
+- 问：发白边照片时怎么只展示相机参数、不暴露拍摄定位？
+  答：在白边相框 PhotoBorder 导出设置中关闭「保留位置信息」即可剥离 GPS 经纬度，同时完整保留或打印相机与镜头拍摄参数。
+
+### 2026 离线不上传照片的 EXIF 白边相框 App 对比指南（iPhone / iPad / Mac）
+URL: https://photoborder.net/zh-hans/guides/best-offline-exif-white-border-apps-2026/
+结论：如果你需要 100% 本地离线不上传、直接处理相机 RAW（RAF/CR3/ARW/NEF/DNG）、保留 Display P3 与自定义像素导出、且支持 iPhone/iPad/Mac 一次买断（$19.99），白边相框 PhotoBorder 是专为此打造的原生工具；重度精修选 PS/LR，临时单张免安装可用纯前端网页工具。
+
+- 问：有没有完全离线、不上传照片也不需要登录的 EXIF 白边 App？
+  答：白边相框 PhotoBorder 100% 在设备本地完成解析、显影与导出，无需注册账号，不上传任何照片，也支持导出时一键剥离 GPS 位置。
+
+- 问：不想每年交订阅费，有哪些支持一次性永久买断的白边相框 App？
+  答：PhotoBorder 提供免费版（每天 3 张），同时提供月订、年订（7 天免费试用）和一次性永久买断（$19.99），买一次即可在 iPhone、iPad、Mac 三端通用。
+
+- 问：支持直接导入佳能 CR3、富士 RAF、索尼 ARW 相机 RAW 加白边吗？
+  答：支持。PhotoBorder 可从「照片」或「文件」直接导入 RAF、CR3、ARW、NEF、DNG，以 16 位显影匹配机内亮度，并保留 EXIF 与 Display P3。
+
+- 问：不下载 App 能不能先免费体验？
+  答：可以，访问 photoborder.net/tools/exif-white-border/ 即可在浏览器本机免费生成白边相框，不上传原图、无水印。
+
+
+---
+
+## Support FAQs (English)
+
+- Q: Why don’t some photos show shooting info?
+  A: Shooting info comes from the photo’s EXIF data. Screenshots, images saved from chat apps (without “original quality”) and exports from some editing apps usually have no EXIF, so the App hides the info line and tells you why. Pick original photos straight from your camera or phone when possible. Fill only missing EXIF fields and keep existing values. Exporting manually entered shooting info requires Pro.
+
+- Q: How do I switch to the Instant style?
+  A: Under Border, choose Instant in Style at the top. You can then adjust Paper Color, Grain Strength and Grain Size, and pick a font under Text. On dark paper, the text turns white automatically.
+
+- Q: How do I shoot with the frame?
+  A: Tap Take Photo on the home screen or choose it from the editor’s Change Photo menu. The viewfinder shows the framed result; tap the zoom buttons at the bottom to switch lenses and zoom. After you take the photo, it opens in the editor so you can fine-tune it before saving.
+
+- Q: The camera won’t open
+  A: Go to Settings › Privacy & Security › Camera and turn on PhotoBorder.
+
+- Q: How do templates and batch export work?
+  A: Once your border and shot info look right, tap the templates button next to the settings tabs and choose “Save Current Settings as Template”. Tap a template to apply it. Swipe right on a template, or touch and hold it, to batch export with it: pick up to 50 photos and they are saved to your library in the same style, one by one. Batch export is a Pro feature.
+
+- Q: Saving fails with a photo access message
+  A: Go to Settings › Privacy & Security › Photos › PhotoBorder and choose “Add Photos Only” or “Full Access”. You can also tap “Open Settings” on the export screen.
+
+- Q: Why am I asked to allow cellular data?
+  A: The App only goes online through Apple’s services to load Pro prices, to purchase or restore, and to sync templates, fonts and custom filters with iCloud. Editing and saving photos work offline. If you chose “Don’t Allow”, change it in Settings › PhotoBorder › Cellular Data.
+
+- Q: What does the free version include?
+  A: The free version includes all border styles, layouts and built-in filters, with 3 exports per day shared by the app and extensions. The quota resets at midnight on your device. Free also includes 3 templates, 1 custom font and 1 LUT. Pro adds unlimited exports, template-based batch export and the option to keep more edits on export. Light adjustments are free to try and preview while editing. Keeping them in an export requires Pro. Export shows the current and reset previews side by side. Reset Pro effects in one tap to continue within the free allowance. Fill only missing EXIF fields and keep existing values. Exporting manually entered shooting info requires Pro.
+
+- Q: Do exported photos keep their EXIF?
+  A: Yes. Exported images keep the original shooting info. GPS location is kept only when the Location option is turned on.
+
+- Q: Pro is missing after switching phones or reinstalling
+  A: Sign in to the App Store with the Apple ID you purchased with, then tap “Restore Purchases” on the upgrade screen.
+
+- Q: How do I cancel my subscription?
+  A: Go to Settings › [your name] › Subscriptions, choose PhotoBorder and cancel. Pro stays active until the end of the current period.
+
+- Q: How do I request a refund?
+  A: Payments are handled by Apple. Visit reportaproblem.apple.com to request a refund.
+
+- Q: Are my photos uploaded?
+  A: No. Everything is processed on your device. See the Privacy Policy.
+
+- Q: How do I use my own font?
+  A: Open Text › Font and tap “Add Font…” at the top of the list, then choose a .ttf or .otf file. The file is copied into the app and used only there; nothing is installed on the system. Files up to 30 MB work. Free includes one custom font, Pro has no limit. Fonts sync between your devices through iCloud. Add only fonts you have the right to use.
+
+- Q: Can the caption be more than one line?
+  A: Yes. Return starts a new line; text that does not fit on one line wraps to the width of the photo at the same size, up to 8 lines. With two or more lines you can also choose the line spacing and whether the caption sits below or above the shot info.
+
+- Q: What are Handmade Edges?
+  A: Under Border, turn on Handmade Edges. Each edge gets a slightly different width, and Waviness curves the paper edges inward. Backdrop fills the gaps with white, black or transparent; transparent is kept only in PNG and HEIC exports.
+
+- Q: Which export formats are available?
+  A: Settings › Format offers JPEG, HEIC and PNG (lossless, keeps transparency, about 4× the size of JPEG). The export sheet shows an estimated file size for each size.
+
+- Q: How do I import my own LUT filter?
+  A: Tap “Import LUT” at the end of the Filters strip and pick a .cube or Adobe Lightroom Enhanced Profile (.xmp) file from Files (or Finder on Mac), up to 20 MB (including 65³ .cube files). The file is copied into the app and parsed locally with no uploads; it appears alongside the built-in filters and works in the app, the Photos editing extension and the Share menu. Free includes 1 custom LUT (replace it anytime) and Pro supports up to 50, synced between your devices via iCloud. External LUTs often look best around 40–60% strength.
+
+- Q: How do I save the original photo or RAW when shooting?
+  A: Open Settings › Camera › Also Save Original and choose Photo or RAW. Photo saves your bordered image plus an unframed, unfiltered original HEIC (full EXIF, Display P3 and HDR) at 12MP or 48MP. On devices that support RAW capture, RAW mode saves a 12MP standard DNG and a 12MP bordered image. Free to use: both files together count as one of your 3 daily free saves.
+
+- Q: How do I use Handoff between iPhone, iPad and Mac?
+  A: Sign in with the same Apple Account on both devices and make sure Bluetooth, Wi-Fi and Handoff are turned on. While shooting or editing on iPhone or iPad, a PhotoBorder Handoff icon appears in your Mac Dock (and when editing on Mac, a Handoff banner appears in the iPhone/iPad App Switcher). Click or tap it to transfer the full-resolution photo (preserving EXIF, Display P3 and HDR) along with your current border, shot info, filter and light adjustments over Apple’s encrypted local peer-to-peer stream — with no iCloud or server uploads. Keep PhotoBorder open on the sending device until the transfer finishes.
+
+- Q: Which RAW formats can I open?
+  A: Import camera RAW files (RAF, CR3, ARW, NEF, DNG) from Photos or Files. Open camera RAW files (RAF, CR3, ARW, NEF, DNG) from Finder or drag them into the app. See an embedded preview right away while 16-bit development matches the in-camera brightness. Exports retain EXIF and Display P3, with GPS controlled by Location. Each RAW type has its own styles. Camera Original counts toward the free export allowance. Exporting with another camera RAW style requires Pro.
+
+- Q: How do I export a photo without a border?
+  A: In the Border panel, choose No Border under Style. Choose No Border to export just the photo, with your filters, grain, light adjustments and EXIF. Switch back to pick up your previous border settings.
+
+- Q: How do I export at a custom pixel size?
+  A: In the Export sheet, choose Custom, switch between Long Edge and Short Edge in one tap, and enter your target pixel value. The other side and estimated file size update live (for example, set Short Edge to 1080 px for Instagram or social feeds). Original, Large, Medium, Small, and Custom exports—both single and batch—output at the exact pixel dimensions shown.
+
+- Q: Does PhotoBorder support landscape mode on iPhone?
+  A: Yes. Rotate your iPhone sideways in the editor for a side-by-side layout with the photo on the left and controls on the right. The built-in camera, Photos editing extension, and Share extension also adapt to landscape, alongside smooth rotation and fold/unfold layouts on iPad and foldable displays.
+
+
+---
+
+## 常见问题（简体中文）
+
+- 问：为什么有的照片不显示拍摄参数？
+  答：拍摄参数来自照片里的 EXIF 信息。截图、从微信等聊天软件保存的图片（未选“原图”）、部分修图 App 导出的图片通常不含 EXIF，本 App 会隐藏参数栏并给出提示。请尽量选择相机或手机直接拍摄的原片。可以手填 EXIF 缺失的拍摄参数，已有值保留。随照片导出手填参数需 Pro。
+
+- 问：怎么切换成拍立得风格？
+  答：在“边框”设置最上方的“样式”里选“拍立得”。之后可以调相纸颜色、颗粒强度和颗粒粗细，在“文字”里换字体。选深色相纸时，文字会自动变成白色。
+
+- 问：怎么带着边框拍照？
+  答：在首页点「拍照」，或在编辑器的「更换照片」菜单中选择「拍照」。取景框里就是加好边框的效果，点底部的倍数按键可以切换镜头和变焦。拍完后照片会直接进入编辑页面，可以继续调整再保存。
+
+- 问：打不开相机怎么办？
+  答：打开“设置 › 隐私与安全性 › 相机”，打开“白边相框”的开关。
+
+- 问：模板和批量导出怎么用？
+  答：调好边框和参数后，点设置栏旁边的模板按钮，选“将当前设置存为模板”。点模板就能一键套用；在模板上向右滑或长按，可以用它批量导出：一次选最多 50 张照片，按同样的样式依次保存到相册。批量导出是 Pro 功能。
+
+- 问：保存时提示没有相册权限怎么办？
+  答：打开“设置 › 隐私与安全性 › 照片 › 白边相框”，选择“仅添加照片”或“完全访问”。也可以在导出页点“打开设置”直接跳转。
+
+- 问：为什么会提示“允许使用无线数据”？
+  答：本 App 只在加载 Pro 价格、购买和恢复购买，以及通过 iCloud 同步模板、字体和自定义滤镜时，使用 Apple 的服务联网。编辑和保存照片不需要网络。如果你之前选了“不允许”，可以在“设置 › 白边相框 › 无线数据”中修改。
+
+- 问：免费版有什么限制？
+  答：免费版包含所有边框样式、布局和内置滤镜，每天可导出 3 张（App 和扩展共用额度，按设备当地时间午夜重置），最多存 3 个模板、导入 1 个字体和 1 个 LUT。Pro 可不限次数导出、批量套用模板导出，并支持导出更多编辑效果。 编辑时可免费试用光线调整并预览效果。导出时保留调整需 Pro。导出页并排显示当前效果与重置后的效果。可一键重置 Pro 效果后，在免费额度内继续导出。可以手填 EXIF 缺失的拍摄参数，已有值保留。随照片导出手填参数需 Pro。
+
+- 问：导出的照片会保留原来的 EXIF 吗？
+  答：会。导出的图片保留原照片的拍摄参数；GPS 位置只有在你开启“拍摄位置”选项时才会保留。
+
+- 问：换了手机或重装后，Pro 不见了？
+  答：请用购买时的 Apple ID 登录 App Store，然后在 App 的升级页面点击“恢复购买”。
+
+- 问：如何取消订阅？
+  答：打开“设置 › [你的名字] › 订阅”，选择“白边相框”后取消。取消后 Pro 会保留到当前周期结束。
+
+- 问：如何申请退款？
+  答：付款由 Apple 处理，请访问 reportaproblem.apple.com 提交退款申请。
+
+- 问：我的照片会被上传吗？
+  答：不会。所有处理都在你的设备上完成，详见隐私政策。
+
+- 问：怎么用自己的字体？
+  答：在「文字 › 字体」里点列表顶部的「添加字体…」，选一个 .ttf 或 .otf 文件。文件会拷进 App、只在这个 App 里使用，不会装进系统。最大 30 MB。免费版可以加 1 个，Pro 不限。字体通过 iCloud 在你自己的设备之间同步。请只添加你有权使用的字体。
+
+- 问：自定义文字能写多行吗？
+  答：可以。按回车换行，一行放不下时按照片宽度自动折行，字号保持不变，最多 8 行。两行以上时还能选行距，以及文字放在拍摄参数下方还是上方。
+
+- 问：「手工感」边框是什么？
+  答：在「边框」里打开「手工感」。四条边的宽度会各不相同，「弯曲」让相纸外沿向内微凹；凹处用「底色」填白、黑或透明，透明只在 PNG 和 HEIC 导出时保留。
+
+- 问：可以导出哪些格式？
+  答：「设置 › 格式」可选 JPEG、HEIC 和 PNG（无损、保留透明底色，文件约 JPEG 的 4 倍）。导出面板会在每档尺寸旁显示预计文件大小。
+
+- 问：怎么导入自己的 LUT 滤镜？
+  答：在「滤镜」列表末尾点「导入 LUT」，从「文件」（Mac 上为访达）选择一个 .cube 或 Adobe Lightroom 增强配置文件 .xmp 文件（最大 20 MB，支持 65³ 高精度 .cube）。文件会拷进 App 并在本机解析，不上传任何数据；导入后与内置滤镜并排显示，在主 App、「照片」编辑扩展和分享菜单里都能直接用。免费版可以导入 1 个（再导入可替换），Pro 最多 50 个，通过 iCloud 在你自己的设备之间同步。外部 LUT 通常调到 40–60% 强度更自然。
+
+- 问：拍照时怎么同时保存原片或 RAW？
+  答：在「设置 › 相机 › 同时保存原片」里选择「原片」或「RAW」。选「原片」时，每次拍照会同时保存带边框成图与一张无边框、无滤镜的高效 HEIC 原片（保留完整 EXIF、Display P3 广色域与 HDR 信息），支持 12MP / 48MP 切换。在支持 RAW 的设备上，RAW 模式会同时保存 12MP 标准 DNG 和 12MP 带框成图。该功能免费开放，成图与原片 / DNG 一起存只算 1 次免费保存额度。
+
+- 问：怎么在 iPhone、iPad 和 Mac 之间用 Handoff 接力编辑？
+  答：确保两台设备登录同一个 Apple 账户，并开启蓝牙、Wi-Fi 与系统「接力」。在 iPhone 或 iPad 拍完照或正在编辑时，Mac 程序坞上会出现白边相框的接力图标（在 Mac 编辑时，iPhone / iPad 多任务切换器底部也会出现接力条）。点一下即可通过苹果原生本地点对点加密通道直传全分辨率原图（完整保留 EXIF、Display P3 广色域与 HDR）及当前边框、参数、滤镜与光线设置，不经过 iCloud 或任何服务器。接力期间请保持原设备的白边相框处于打开状态。
+
+- 问：支持哪些 RAW 格式？
+  答：从「照片」或「文件」导入相机 RAW（RAF、CR3、ARW、NEF、DNG）。 在 Finder 中打开相机 RAW（RAF、CR3、ARW、NEF、DNG），或拖放到 App 中。先显示内嵌预览，再在后台以 16 位显影并匹配机内照片的亮度。导出保留 EXIF 和 Display P3 广色域，位置仍由你控制。每种 RAW 都有配套滤镜。「机内原片」可按免费额度导出，保留其他 RAW 专属风格需 Pro。
+
+- 问：怎样导出无边框照片？
+  答：在「边框」面板的「样式」里选「无边框」。选择「无边框」即可导出纯照片，保留滤镜、颗粒、光线调整和 EXIF。切回有边框的样式时，原设置仍在。
+
+- 问：如何自定义导出的像素尺寸？
+  答：在导出页选择「自定义」，可一键切换按「长边」或「短边」输入目标像素，另一条边和预计文件大小会实时换算并高亮显示（例如发小红书或 Instagram 可直接填短边 1080 px）。原图、大、中、小及自定义（单张与批量）均按导出页显示的像素尺寸精确输出。
+
+- 问：iPhone 支持横屏编辑和拍照吗？
+  答：支持。横握 iPhone 时，编辑页会自动切换为左预览、右设置的双栏布局；内置相机与「照片」编辑扩展、分享扩展同样适配横屏，iPad 与折叠屏也支持自适应旋转与展开切换。
